@@ -126,12 +126,8 @@ include $(LOCAL_PATH)/third_party/WebKit/Source/WebKit/chromium/generate_devtool
 include $(LOCAL_PATH)/third_party/WebKit/Source/WebKit/chromium/skia_webkit.target.mk
 include $(LOCAL_PATH)/third_party/WebKit/Source/WebKit/chromium/webkit.target.mk
 include $(LOCAL_PATH)/third_party/WebKit/Source/WebKit/chromium/webkit_wtf_support.target.mk
-include $(LOCAL_PATH)/third_party/angle/src/preprocessor.target.mk
-include $(LOCAL_PATH)/third_party/angle/src/translator_common.target.mk
-include $(LOCAL_PATH)/third_party/angle/src/translator_glsl.target.mk
 include $(LOCAL_PATH)/third_party/ashmem/ashmem.target.mk
 include $(LOCAL_PATH)/third_party/expat/expat.target.mk
-include $(LOCAL_PATH)/third_party/freetype/ft2.target.mk
 include $(LOCAL_PATH)/third_party/harfbuzz/harfbuzz.target.mk
 include $(LOCAL_PATH)/third_party/hyphen/hyphen.target.mk
 include $(LOCAL_PATH)/third_party/iccjpeg/iccjpeg.target.mk
@@ -164,8 +160,6 @@ include $(LOCAL_PATH)/third_party/protobuf/protobuf_lite.target.mk
 include $(LOCAL_PATH)/third_party/protobuf/protoc.host.mk
 include $(LOCAL_PATH)/third_party/qcms/qcms.target.mk
 include $(LOCAL_PATH)/third_party/sqlite/sqlite.target.mk
-include $(LOCAL_PATH)/third_party/v8-i18n/build/api2c.host.mk
-include $(LOCAL_PATH)/third_party/v8-i18n/build/v8-i18n.target.mk
 include $(LOCAL_PATH)/third_party/widevine/cdm/widevine_cdm_version_h.target.mk
 include $(LOCAL_PATH)/third_party/zlib/zlib.target.mk
 include $(LOCAL_PATH)/ui/base/strings/ui_strings.target.mk
